@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDSTORM — Neon Arcade Defender</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #02030a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { text-align: center; }
+  canvas {
+    width: min(96vw, 960px);
+    height: auto;
+    aspect-ratio: 3 / 2;
+    background: #05060f;
+    border: 1px solid rgba(90, 180, 255, 0.35);
+    box-shadow: 0 0 42px rgba(55, 244, 255, 0.16), 0 0 90px rgba(255, 61, 240, 0.08);
+    cursor: crosshair;
+    display: block;
+  }
+  #hint { color: #8fa3c8; font-size: 12px; margin-top: 10px; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">VOIDSTORM · mouse / arrow keys to fly · click / space to fire · P pause · M sound</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
